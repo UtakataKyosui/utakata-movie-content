@@ -1,0 +1,17 @@
+node_modules
+dist/
+qa/output/
+.DS_Store
+tasks/.feedback-*
+tasks/feedback.json
+sources/raw/
+
+# Personal listening desk and local hosting configuration
+/demo/
+/.openai/
+*.wav
+*.ogg
+*.opus
+
+# Local studio planning notes
+/tasks/*.md

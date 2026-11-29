@@ -1,3 +1,4 @@
+import { LifePipe } from "./LifePipe";
 import { Composition, staticFile } from "remotion";
 import { Scene, myCompSchema } from "./Scene";
 import { getMediaMetadata } from "./helpers/get-media-metadata";
@@ -20,6 +21,7 @@ import { getMediaMetadata } from "./helpers/get-media-metadata";
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Composition id="LifePipe" component={LifePipe} fps={24} durationInFrames={1680} width={1280} height={720} />
       <Composition
         id="Scene"
         component={Scene}
